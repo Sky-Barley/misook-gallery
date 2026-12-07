@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>전시실 · 김미숙 수채화전</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="전시실 · 김미숙 수채화전">
+<meta property="og:image" content="https://sky-barley.github.io/misook-gallery/images/share/site.jpg?v=fa282659">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&family=Cormorant+Garamond:ital,wght@1,400&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/room.css">
+<link rel="stylesheet" href="css/guestbook.css">
+</head>
+<body data-page="room">
+<div class="room-bg" aria-hidden="true"></div>
+<div class="room-bg" aria-hidden="true"></div>
+<div class="room-vignette" aria-hidden="true"></div>
+
+<nav class="site-nav">
+  <a class="logo" href="./">김미숙 수채화전<small>Watercolor</small></a>
+  <ul>
+    <li><a href="./#rooms" aria-current="page">전시실</a></li>
+    <li><a href="artist.html">작가 이야기</a></li>
+    <li><a href="guestbook.html">방명록</a></li>
+  </ul>
+</nav>
+
+<main class="room-main">
+  <div class="stage" id="stage" aria-live="polite"></div>
+  <div class="room-bar">
+    <button type="button" id="prev" aria-label="이전 작품">‹</button>
+    <span class="count" id="count"></span>
+    <button type="button" id="next" aria-label="다음 작품">›</button>
+  </div>
+  <p class="room-hint">화살표를 누르거나 화면을 옆으로 밀면 다음 작품으로 걸어갑니다 · 그림을 누르면 크게 보기</p>
+</main>
+
+<div class="entrance" id="entrance" hidden>
+  <div>
+    <p class="no"></p>
+    <p class="name"></p>
+    <div class="line"></div>
+    <p class="intro"></p>
+    <p class="skip">누르면 바로 들어갑니다</p>
+  </div>
+</div>
+
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="크게 보기">
+  <button type="button" class="close" aria-label="닫기">×</button>
+  <img alt="">
+  <p class="tip">그림을 누르면 확대 · 바깥을 누르거나 Esc로 닫기</p>
+</div>
+
+<script type="module" src="js/room.js"></script>
+</body>
+</html>

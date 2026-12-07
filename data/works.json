@@ -1,0 +1,235 @@
+{
+  "title": "김미숙 수채화전",
+  "subtitle": "물빛으로 걸어온 시간",
+  "artist": "김미숙",
+  "intro": "오래 그려 온 수채화들을 한 자리에 모았습니다.\n천천히 걸으며 둘러보세요.",
+  "hero": [
+    "w010",
+    "w001",
+    "w002",
+    "w013",
+    "w005"
+  ],
+  "rooms": [
+    {
+      "id": "still",
+      "name": "꽃이 있는 식탁",
+      "intro": "화병과 과일, 창가의 빛을 담은 정물 (임시 글)",
+      "cover": "w005"
+    },
+    {
+      "id": "flowers",
+      "name": "꽃을 가까이",
+      "intro": "꽃잎 하나하나를 가까이 들여다본 그림 (임시 글)",
+      "cover": "w013"
+    },
+    {
+      "id": "travel",
+      "name": "여행의 풍경",
+      "intro": "여행길에서 만난 빛과 색 (임시 글)",
+      "cover": "w001"
+    }
+  ],
+  "works": [
+    {
+      "id": "w001",
+      "room": "travel",
+      "order": 1,
+      "title": "햇살 계단",
+      "medium": "종이에 수채",
+      "year": "",
+      "size": "",
+      "note": "성당으로 오르는 노란 계단 앞에서 (임시 글)"
+    },
+    {
+      "id": "w002",
+      "room": "still",
+      "order": 1,
+      "title": "해바라기 꽃병",
+      "medium": "종이에 수채",
+      "year": "",
+      "size": "",
+      "note": ""
+    },
+    {
+      "id": "w003",
+      "room": "still",
+      "order": 2,
+      "title": "꽃 화환",
+      "medium": "종이에 수채",
+      "year": "",
+      "size": "",
+      "note": ""
+    },
+    {
+      "id": "w004",
+      "room": "still",
+      "order": 3,
+      "title": "노란 꽃과 사과",
+      "medium": "종이에 수채",
+      "year": "",
+      "size": "",
+      "note": ""
+    },
+    {
+      "id": "w005",
+      "room": "still",
+      "order": 4,
+      "title": "라일락과 찻잔",
+      "medium": "종이에 수채",
+      "year": "",
+      "size": "",
+      "note": ""
+    },
+    {
+      "id": "w006",
+      "room": "still",
+      "order": 5,
+      "title": "해바라기와 사과",
+      "medium": "종이에 수채",
+      "year": "",
+      "size": "",
+      "note": ""
+    },
+    {
+      "id": "w007",
+      "room": "still",
+      "order": 6,
+      "title": "장미와 복숭아",
+      "medium": "종이에 수채",
+      "year": "",
+      "size": "",
+      "note": ""
+    },
+    {
+      "id": "w008",
+      "room": "travel",
+      "order": 2,
+      "title": "바다 앞 빈 의자",
+      "medium": "종이에 수채",
+      "year": "",
+      "size": "",
+      "note": ""
+    },
+    {
+      "id": "w009",
+      "room": "travel",
+      "order": 3,
+      "title": "자작나무 눈길",
+      "medium": "종이에 수채",
+      "year": "",
+      "size": "",
+      "note": ""
+    },
+    {
+      "id": "w010",
+      "room": "travel",
+      "order": 4,
+      "title": "꽃담 아래",
+      "medium": "종이에 수채",
+      "year": "",
+      "size": "",
+      "note": ""
+    },
+    {
+      "id": "w011",
+      "room": "still",
+      "order": 7,
+      "title": "노란 화분의 데이지",
+      "medium": "종이에 수채",
+      "year": "",
+      "size": "",
+      "note": ""
+    },
+    {
+      "id": "w012",
+      "room": "flowers",
+      "order": 1,
+      "title": "분홍 꽃송이들",
+      "medium": "종이에 수채",
+      "year": "",
+      "size": "",
+      "note": ""
+    },
+    {
+      "id": "w013",
+      "room": "flowers",
+      "order": 2,
+      "title": "바다가 보이는 수국",
+      "medium": "종이에 수채",
+      "year": "",
+      "size": "",
+      "note": ""
+    },
+    {
+      "id": "w014",
+      "room": "still",
+      "order": 8,
+      "title": "팬지와 복숭아",
+      "medium": "종이에 수채",
+      "year": "",
+      "size": "",
+      "note": ""
+    },
+    {
+      "id": "w015",
+      "room": "flowers",
+      "order": 3,
+      "title": "붓꽃",
+      "medium": "종이에 수채",
+      "year": "",
+      "size": "",
+      "note": ""
+    },
+    {
+      "id": "w016",
+      "room": "flowers",
+      "order": 4,
+      "title": "해바라기 한 송이",
+      "medium": "종이에 수채",
+      "year": "",
+      "size": "",
+      "note": ""
+    },
+    {
+      "id": "w017",
+      "room": "flowers",
+      "order": 5,
+      "title": "돌담 옆 노란 꽃",
+      "medium": "종이에 수채",
+      "year": "",
+      "size": "",
+      "note": ""
+    },
+    {
+      "id": "w018",
+      "room": "flowers",
+      "order": 6,
+      "title": "보랏빛 수국",
+      "medium": "종이에 수채",
+      "year": "",
+      "size": "",
+      "note": ""
+    },
+    {
+      "id": "w019",
+      "room": "still",
+      "order": 9,
+      "title": "바구니 속 사과",
+      "medium": "종이에 수채",
+      "year": "",
+      "size": "",
+      "note": ""
+    },
+    {
+      "id": "w020",
+      "room": "still",
+      "order": 10,
+      "title": "데이지 꽃바구니",
+      "medium": "종이에 수채",
+      "year": "",
+      "size": "",
+      "note": ""
+    }
+  ]
+}

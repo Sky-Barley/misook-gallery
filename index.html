@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>김미숙 수채화전</title>
+<meta name="description" content="김미숙 작가의 수채화 온라인 전시관">
+<meta property="og:type" content="website">
+<meta property="og:title" content="김미숙 수채화전">
+<meta property="og:description" content="김미숙 작가의 수채화 온라인 전시관">
+<meta property="og:image" content="https://sky-barley.github.io/misook-gallery/images/share/site.jpg?v=fa282659">
+<meta property="og:url" content="https://sky-barley.github.io/misook-gallery/">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&family=Cormorant+Garamond:ital,wght@1,400&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/home.css">
+<link rel="stylesheet" href="css/guestbook.css">
+</head>
+<body>
+<nav class="site-nav">
+  <a class="logo" href="./">김미숙 수채화전<small>Watercolor</small></a>
+  <ul>
+    <li><a href="#rooms">전시실</a></li>
+    <li><a href="artist.html">작가 이야기</a></li>
+    <li><a href="guestbook.html">방명록</a></li>
+  </ul>
+</nav>
+
+<main>
+  <section class="hero-bg" id="hero" aria-label="대표 그림">
+    <div class="slides" id="slides"></div>
+    <div class="shade" aria-hidden="true"></div>
+    <div class="hero-top"><span id="hero-count"></span></div>
+    <a class="enter-badge" id="enter-badge" href="room.html" aria-label="전시실 입장하기">
+      <svg viewBox="0 0 120 120" aria-hidden="true"><defs><path id="badge-path" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs>
+        <text><textPath href="#badge-path">· 전시실 입장하기 · ENTER THE GALLERY </textPath></text>
+        <circle cx="60" cy="60" r="20"/><path d="M53 60h14m-5-5 5 5-5 5"/></svg>
+    </a>
+    <div class="hero-title">
+      <p class="eyebrow">Watercolor Exhibition</p>
+      <h1><span data-bind="artist">김미숙</span><br>수채화전</h1>
+      <p class="subtitle" data-bind="subtitle"></p>
+      <a class="btn solid" id="enter" href="room.html">전시실 입장하기 <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="hero-now" id="hero-now" aria-live="polite"></div>
+    <div class="hero-dots" id="hero-dots"></div>
+    <div class="hero-vert" aria-hidden="true"><span>WELCOME · 김미숙 수채화전 · WELCOME</span></div>
+  </section>
+
+  <section class="section intro-band">
+    <div class="wrap"><p class="intro" data-bind="intro"></p></div>
+  </section>
+
+  <section class="section" id="artist">
+    <div class="wrap artist-sum">
+      <div class="photo"><img src="images/artist.webp" width="388" height="485" alt="작가 김미숙" decoding="async"></div>
+      <div>
+        <p class="eyebrow">Artist</p>
+        <h2>작가 · <span data-bind="artist">김미숙</span></h2>
+        <p>작가 소개 글은 받아서 채울 예정이에요.<br>(임시 글)</p>
+        <a class="more" href="artist.html">작가 이야기 더 보기 →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="guide">
+    <div class="wrap">
+      <p class="eyebrow">How to visit</p>
+      <h2>관람 안내</h2>
+      <div class="gold-line"></div>
+      <div class="guide">
+        <dl>
+          <dt>작가</dt><dd data-bind="artist">김미숙</dd>
+          <dt>전시실</dt><dd id="stat-line"></dd>
+          <dt>관람</dt><dd>언제든, 무료</dd>
+          <div class="social-row" id="social-row" hidden><dt>함께한 마음</dt><dd id="social-line"></dd></div>
+        </dl>
+        <ol>
+          <li>‘전시실 입장하기’를 누르면 첫 전시실부터 차례로 들어갑니다.</li>
+          <li>화살표를 누르거나 화면을 옆으로 밀면 다음 작품 앞으로 걸어갑니다.</li>
+          <li>작품을 누르면 크게 볼 수 있습니다.</li>
+          <li>마음에 드는 작품에는 ‘좋아요’와 이야기를 남겨 주세요.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="rooms">
+    <div class="wrap">
+      <p class="eyebrow">Galleries</p>
+      <h2>전시실</h2>
+      <div class="gold-line"></div>
+      <ul class="rooms" id="room-list"></ul>
+    </div>
+  </section>
+
+  <section class="section gb-preview" id="guestbook-preview">
+    <div class="wrap">
+      <p class="eyebrow">Guestbook</p>
+      <h2>방명록</h2>
+      <div class="gold-line"></div>
+      <ul class="gb-list" id="gb-latest"></ul>
+      <p class="notice" id="gb-latest-status">불러오는 중…</p>
+      <a class="btn" href="guestbook.html">방명록에 글 남기기 →</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">© 김미숙 · 모든 그림의 저작권은 작가에게 있습니다.</footer>
+
+<script type="module" src="js/home.js"></script>
+</body>
+</html>

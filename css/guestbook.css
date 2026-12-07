@@ -1,0 +1,44 @@
+/* 방명록·작품 이야기·좋아요 (첫 화면·전시실·방명록 공통) */
+.gb-form { display: grid; gap: 14px; margin-top: 8px; }
+.gb-label { display: grid; gap: 6px; font-size: 15px; color: var(--muted); }
+.gb-name, .gb-message {
+  font: inherit; font-size: 17px; color: var(--text);
+  background: rgba(0,0,0,.28); border: 1px solid rgba(255,255,255,.18);
+  padding: 12px 14px; border-radius: 2px; width: 100%;
+}
+.gb-name { max-width: 320px; min-height: 48px; }
+.gb-message { resize: vertical; min-height: 110px; line-height: 1.7; }
+.gb-name:focus, .gb-message:focus { outline: 2px solid var(--gold); outline-offset: 1px; border-color: transparent; }
+.gb-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.gb-left { font-size: 14px; color: var(--muted); }
+.gb-left.over { color: #e8a08a; }
+.gb-submit:disabled { opacity: .6; cursor: default; }
+.gb-note { font-size: 15px; color: #e6cf8e; min-height: 1.5em; }
+.gb-note:empty { min-height: 0; }
+
+.gb-list { list-style: none; display: grid; gap: 14px; margin: 6px 0 18px; }
+.post { padding: 16px 18px; background: #181715; border: 1px solid #2c2a27; }
+.post-head { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
+.post-name { font-family: var(--serif); font-weight: 700; color: var(--text); }
+.post-date { font-size: 13px; color: var(--muted); white-space: nowrap; }
+.post-about { font-size: 13px; color: var(--gold); margin-top: 2px; }
+.post-msg { margin-top: 8px; color: #d8d1c2; white-space: pre-line; overflow-wrap: anywhere; }
+.gb-status { color: var(--muted); margin-bottom: 16px; }
+.gb-more { margin: 0 0 24px; }
+
+.like-btn { min-height: 48px; padding: 0 20px; font-size: 16px; gap: 6px; }
+.like-btn .heart { color: #e6a0a0; font-size: 18px; line-height: 1; }
+.like-btn[aria-pressed="true"] { background: rgba(201,169,97,.2); }
+.like-btn[aria-pressed="true"] .heart { color: #f07a7a; }
+.like-btn:disabled { opacity: .7; }
+
+/* 전시실 작품 이야기 (작게) */
+.piece-stories { margin-top: 22px; border-top: 1px solid rgba(255,255,255,.14); padding-top: 14px; }
+.piece-stories h2 { font-family: var(--serif); font-size: 16px; font-weight: 700; letter-spacing: .06em; margin-bottom: 10px; color: #e3dccd; }
+.piece-stories .post { padding: 10px 12px; background: rgba(0,0,0,.28); border-color: rgba(255,255,255,.1); }
+.piece-stories .gb-list { gap: 8px; margin-bottom: 10px; }
+.piece-stories .post-msg { font-size: 15px; margin-top: 4px; }
+.piece-stories .gb-status { font-size: 14px; margin-bottom: 8px; }
+.gb-toggle { background: none; border: 0; border-bottom: 1px solid var(--gold); color: var(--gold); font-size: 15px; min-height: 44px; padding: 0; }
+.piece-stories .gb-message { min-height: 84px; font-size: 16px; }
+.piece-stories .gb-name { font-size: 16px; }
